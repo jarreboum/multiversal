@@ -784,6 +784,8 @@
         value: "'sign'"
       - name: typeType
         value: "'type'"
+      - name: typeAppParameters
+        value: "'appa'"
       - name: typeEnumerated
         value: "'enum'"
       - name: typeTrue

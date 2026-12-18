@@ -441,6 +441,19 @@
 
 # ####
 
+- enum:
+    values:
+      - name: receiverIDisPSN
+        value: 0x8000
+      - name: receiverIDisSignature
+        value: 0x7000
+      - name: receiverIDisSessionID
+        value: 0x6000
+      - name: receiverIDisTargetID
+        value: 0x5000
+
+# ####
+
 - function:
     name: PostHighLevelEvent
     return: OSErr

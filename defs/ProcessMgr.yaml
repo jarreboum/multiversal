@@ -182,6 +182,8 @@
     values:
       - name: procNotFound
         value: -600
+      - name: protocolErr
+        value: -603
 
 # ####
 
